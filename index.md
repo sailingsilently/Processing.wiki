@@ -12,3 +12,6 @@ react wisely(by change the route of the game map) to avoid being captured by the
 who guard the area.
 
 Psst, tell you a secret, you can save the edited game map by pressing 'SHIFT' + '+'
+
+That the game looks like:
+![Girl in wanderland](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0001.png)
