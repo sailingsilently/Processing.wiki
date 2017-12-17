@@ -19,3 +19,6 @@ That the game looks like:
 ![Girl in Wonderland 0002](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0002.png)
 
 ![Girl in Wonderland 0003](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0003.png)
+
+I've changed improved the program during the exhibition period. The exhibition provide me a chance to do free alpha test of the program. I've changed one of the program's behaviors which hadn't been expected by user. Due to popular demanding, 
+I've added a brief instruction of the gameplay. 
