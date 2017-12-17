@@ -11,4 +11,4 @@ impossible space. In order to reach the target location, the user must  react sw
 react wisely(by change the route of the game map) to avoid being captured by the evil rock pieces 
 who guard the area.
 
-Psst, tell you a secret, you can save the edited game map by press 'SHIFT' + '+'
+Psst, tell you a secret, you can save the edited game map by pressing 'SHIFT' + '+'
