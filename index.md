@@ -14,4 +14,8 @@ who guard the area.
 Psst, tell you a secret, you can save the edited game map by pressing 'SHIFT' + '+'
 
 That the game looks like:
-![Girl in wanderland](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0001.png)
+![Girl in Wonderland 0001](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0001.png)
+
+![Girl in Wonderland 0002](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0002.png)
+
+![Girl in Wonderland 0003](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0003.png)
