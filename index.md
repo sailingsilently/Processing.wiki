@@ -1,0 +1,10 @@
+This is the link of my final project of the class: Hide & Seek
+
+It is a interactive 2D game. The user control a playable character wandering through a dangerous 
+impossible space. In order to reach the target location, the user must  react swiftly and / or
+react wisely(by change the route of the game map) to avoid being captured by the evil rock pieces 
+who guard the area.
+
+Psst, tell you a secret, you can save the edited game map by press 'SHIFT' + '+'
+
+[Final Project: Hide & Seek](https://github.com/sailingsilently/Processing/tree/master/Hide_Seek_alpha)
