@@ -4,7 +4,7 @@
 
 This is the link of my final project of the class: 
 
-:princess: **Hide & Seek** [Final Project: Hide & Seek](https://github.com/sailingsilently/Processing/tree/master/Hide_Seek_alpha)
+:princess: **Hide & Seek** [Final Project: Hide & Seek](https://github.com/sailingsilently/Processing/tree/master/Hide_Seek_alpha) (repository)
 
 It is a interactive 2D game. The user control a playable character wandering through a dangerous 
 impossible space. In order to reach the target location, the user must  react swiftly and / or
