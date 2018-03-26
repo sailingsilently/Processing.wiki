@@ -16,6 +16,7 @@ Press left mouse key to move the character; Press right mouse key and drag to re
 Psst, tell you a secret, you can save the edited game map anytime by pressing 'SHIFT' + '+'
 
 That is what the game looks like:
+
 ![Girl in Wonderland 0001](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0001.png)
 
 ![Girl in Wonderland 0002](https://raw.githubusercontent.com/sailingsilently/Processing/master/Hide_Seek_alpha/data/screen_captures/0002.png)
